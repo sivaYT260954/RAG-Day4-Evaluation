@@ -1,0 +1,418 @@
+{
+    "total_questions": 25,
+    "source_hit_at_5": 0.88,
+    "refusal_correct": 3,
+    "refusal_total": 3,
+    "results": [
+        {
+            "id": "Q01",
+            "type": "simple_fact",
+            "question": "In which year was GreenLeaf founded?",
+            "correct_answer": "2021",
+            "answer": "GreenLeaf Office Supplies was founded in 2021.\nHead office: Coimbatore, Tamil Nadu.\nCore values: Reliability, Simplicity, Responsible Sourcing.\nOperating days: Monday to Saturday.\nCustomer support hours: 9 AM to 6 PM.",
+            "contexts": [
+                "GreenLeaf Office Supplies was founded in 2021.\nHead office: Coimbatore, Tamil Nadu.\nCore values: Reliability, Simplicity, Responsible Sourcing.\nOperating days: Monday to Saturday.\nCustomer support hours: 9 AM to 6 PM.",
+                "Total employees: 18.\nOperations: 8 employees.\nSales: 4 employees.\nCustomer support: 3 employees.\nAdministration: 3 employees.\nPackaging: Recyclable cardboard.\nWaste reduction target: 20% by end of 2027.\nBaseline year: 2025."
+            ],
+            "sources": [
+                "corpus/greenleaf_company_handbook.txt"
+            ],
+            "source_hit_at_5": 1,
+            "status": "success"
+        },
+        {
+            "id": "Q02",
+            "type": "simple_fact",
+            "question": "Where is GreenLeaf's head office?",
+            "correct_answer": "Coimbatore, Tamil Nadu",
+            "answer": "GreenLeaf Office Supplies was founded in 2021.\nHead office: Coimbatore, Tamil Nadu.\nCore values: Reliability, Simplicity, Responsible Sourcing.\nOperating days: Monday to Saturday.\nCustomer support hours: 9 AM to 6 PM.",
+            "contexts": [
+                "GreenLeaf Office Supplies was founded in 2021.\nHead office: Coimbatore, Tamil Nadu.\nCore values: Reliability, Simplicity, Responsible Sourcing.\nOperating days: Monday to Saturday.\nCustomer support hours: 9 AM to 6 PM."
+            ],
+            "sources": [
+                "corpus/greenleaf_company_handbook.txt"
+            ],
+            "source_hit_at_5": 1,
+            "status": "success"
+        },
+        {
+            "id": "Q03",
+            "type": "simple_fact",
+            "question": "What are the company's three core values?",
+            "correct_answer": "Reliability, simplicity, and responsible sourcing",
+            "answer": "GreenLeaf Office Supplies was founded in 2021.\nHead office: Coimbatore, Tamil Nadu.\nCore values: Reliability, Simplicity, Responsible Sourcing.\nOperating days: Monday to Saturday.\nCustomer support hours: 9 AM to 6 PM.",
+            "contexts": [
+                "GreenLeaf Office Supplies was founded in 2021.\nHead office: Coimbatore, Tamil Nadu.\nCore values: Reliability, Simplicity, Responsible Sourcing.\nOperating days: Monday to Saturday.\nCustomer support hours: 9 AM to 6 PM."
+            ],
+            "sources": [
+                "corpus/greenleaf_company_handbook.txt"
+            ],
+            "source_hit_at_5": 1,
+            "status": "success"
+        },
+        {
+            "id": "Q04",
+            "type": "simple_fact",
+            "question": "On which days does the company operate?",
+            "correct_answer": "Monday to Saturday",
+            "answer": "GreenLeaf Office Supplies was founded in 2021.\nHead office: Coimbatore, Tamil Nadu.\nCore values: Reliability, Simplicity, Responsible Sourcing.\nOperating days: Monday to Saturday.\nCustomer support hours: 9 AM to 6 PM.",
+            "contexts": [
+                "GreenLeaf Office Supplies was founded in 2021.\nHead office: Coimbatore, Tamil Nadu.\nCore values: Reliability, Simplicity, Responsible Sourcing.\nOperating days: Monday to Saturday.\nCustomer support hours: 9 AM to 6 PM.",
+                "Products include notebooks, printer paper, pens, folders.\nOne notebook pack contains 5 notebooks.\nOne printer paper carton contains 10 reams.\nOne ream contains 500 sheets.\nMinimum free delivery order: Rs.2000.\nOrders below Rs.2000 have Rs.100 delivery fee.\nNormal dispatch: 2 business days.\nCustomized order preparation: 5 business days.",
+                "Standard delivery: 3 to 5 business days.\nRemote delivery: Up to 7 business days.\nDamaged items must be reported within 48 hours.\nReturn requires invoice number and photographs.\nApproved return collection: 3 business days.\nRefund: 7 business days after inspection."
+            ],
+            "sources": [
+                "corpus/greenleaf_company_handbook.txt"
+            ],
+            "source_hit_at_5": 1,
+            "status": "success"
+        },
+        {
+            "id": "Q05",
+            "type": "simple_fact",
+            "question": "What are customer support hours?",
+            "correct_answer": "9:00 AM to 6:00 PM",
+            "answer": "GreenLeaf Office Supplies was founded in 2021.\nHead office: Coimbatore, Tamil Nadu.\nCore values: Reliability, Simplicity, Responsible Sourcing.\nOperating days: Monday to Saturday.\nCustomer support hours: 9 AM to 6 PM.",
+            "contexts": [
+                "GreenLeaf Office Supplies was founded in 2021.\nHead office: Coimbatore, Tamil Nadu.\nCore values: Reliability, Simplicity, Responsible Sourcing.\nOperating days: Monday to Saturday.\nCustomer support hours: 9 AM to 6 PM.",
+                "Total employees: 18.\nOperations: 8 employees.\nSales: 4 employees.\nCustomer support: 3 employees.\nAdministration: 3 employees.\nPackaging: Recyclable cardboard.\nWaste reduction target: 20% by end of 2027.\nBaseline year: 2025.",
+                "Standard delivery: 3 to 5 business days.\nRemote delivery: Up to 7 business days.\nDamaged items must be reported within 48 hours.\nReturn requires invoice number and photographs.\nApproved return collection: 3 business days.\nRefund: 7 business days after inspection."
+            ],
+            "sources": [
+                "corpus/greenleaf_company_handbook.txt"
+            ],
+            "source_hit_at_5": 1,
+            "status": "success"
+        },
+        {
+            "id": "Q06",
+            "type": "simple_fact",
+            "question": "How many notebooks are in a standard pack?",
+            "correct_answer": "5 notebooks",
+            "answer": "Products include notebooks, printer paper, pens, folders.\nOne notebook pack contains 5 notebooks.\nOne printer paper carton contains 10 reams.\nOne ream contains 500 sheets.\nMinimum free delivery order: Rs.2000.\nOrders below Rs.2000 have Rs.100 delivery fee.\nNormal dispatch: 2 business days.\nCustomized order preparation: 5 business days.",
+            "contexts": [
+                "Products include notebooks, printer paper, pens, folders.\nOne notebook pack contains 5 notebooks.\nOne printer paper carton contains 10 reams.\nOne ream contains 500 sheets.\nMinimum free delivery order: Rs.2000.\nOrders below Rs.2000 have Rs.100 delivery fee.\nNormal dispatch: 2 business days.\nCustomized order preparation: 5 business days.",
+                "Standard delivery: 3 to 5 business days.\nRemote delivery: Up to 7 business days.\nDamaged items must be reported within 48 hours.\nReturn requires invoice number and photographs.\nApproved return collection: 3 business days.\nRefund: 7 business days after inspection.",
+                "None: ['2026-01', 'Notebook pack', '120', '18000']",
+                "None: ['2026-02', 'Notebook pack', '150', '22500']",
+                "None: ['2026-03', 'Notebook pack', '100', '15000']"
+            ],
+            "sources": [
+                "corpus/greenleaf_company_handbook.txt",
+                "corpus/sales_records.csv"
+            ],
+            "source_hit_at_5": 1,
+            "status": "success"
+        },
+        {
+            "id": "Q07",
+            "type": "simple_fact",
+            "question": "How many reams are in a printer paper carton?",
+            "correct_answer": "10 reams",
+            "answer": "Products include notebooks, printer paper, pens, folders.\nOne notebook pack contains 5 notebooks.\nOne printer paper carton contains 10 reams.\nOne ream contains 500 sheets.\nMinimum free delivery order: Rs.2000.\nOrders below Rs.2000 have Rs.100 delivery fee.\nNormal dispatch: 2 business days.\nCustomized order preparation: 5 business days.",
+            "contexts": [
+                "Products include notebooks, printer paper, pens, folders.\nOne notebook pack contains 5 notebooks.\nOne printer paper carton contains 10 reams.\nOne ream contains 500 sheets.\nMinimum free delivery order: Rs.2000.\nOrders below Rs.2000 have Rs.100 delivery fee.\nNormal dispatch: 2 business days.\nCustomized order preparation: 5 business days.",
+                "None: ['2026-01', 'Printer paper carton', '80', '32000']",
+                "None: ['2026-02', 'Printer paper carton', '75', '30000']",
+                "None: ['2026-03', 'Printer paper carton', '90', '36000']"
+            ],
+            "sources": [
+                "corpus/greenleaf_company_handbook.txt",
+                "corpus/sales_records.csv"
+            ],
+            "source_hit_at_5": 1,
+            "status": "success"
+        },
+        {
+            "id": "Q08",
+            "type": "simple_fact",
+            "question": "How many sheets are in one ream?",
+            "correct_answer": "500 sheets",
+            "answer": "Products include notebooks, printer paper, pens, folders.\nOne notebook pack contains 5 notebooks.\nOne printer paper carton contains 10 reams.\nOne ream contains 500 sheets.\nMinimum free delivery order: Rs.2000.\nOrders below Rs.2000 have Rs.100 delivery fee.\nNormal dispatch: 2 business days.\nCustomized order preparation: 5 business days.",
+            "contexts": [
+                "Products include notebooks, printer paper, pens, folders.\nOne notebook pack contains 5 notebooks.\nOne printer paper carton contains 10 reams.\nOne ream contains 500 sheets.\nMinimum free delivery order: Rs.2000.\nOrders below Rs.2000 have Rs.100 delivery fee.\nNormal dispatch: 2 business days.\nCustomized order preparation: 5 business days."
+            ],
+            "sources": [
+                "corpus/greenleaf_company_handbook.txt"
+            ],
+            "source_hit_at_5": 1,
+            "status": "success"
+        },
+        {
+            "id": "Q09",
+            "type": "simple_fact",
+            "question": "What is the minimum order value for free delivery?",
+            "correct_answer": "2000 INR",
+            "answer": "Products include notebooks, printer paper, pens, folders.\nOne notebook pack contains 5 notebooks.\nOne printer paper carton contains 10 reams.\nOne ream contains 500 sheets.\nMinimum free delivery order: Rs.2000.\nOrders below Rs.2000 have Rs.100 delivery fee.\nNormal dispatch: 2 business days.\nCustomized order preparation: 5 business days.",
+            "contexts": [
+                "Products include notebooks, printer paper, pens, folders.\nOne notebook pack contains 5 notebooks.\nOne printer paper carton contains 10 reams.\nOne ream contains 500 sheets.\nMinimum free delivery order: Rs.2000.\nOrders below Rs.2000 have Rs.100 delivery fee.\nNormal dispatch: 2 business days.\nCustomized order preparation: 5 business days.",
+                "[Page 3 - Delivery and Returns]",
+                "Standard delivery: 3 to 5 business days.\nRemote delivery: Up to 7 business days.\nDamaged items must be reported within 48 hours.\nReturn requires invoice number and photographs.\nApproved return collection: 3 business days.\nRefund: 7 business days after inspection."
+            ],
+            "sources": [
+                "corpus/greenleaf_company_handbook.txt"
+            ],
+            "source_hit_at_5": 1,
+            "status": "success"
+        },
+        {
+            "id": "Q10",
+            "type": "simple_fact",
+            "question": "How soon must damaged items be reported?",
+            "correct_answer": "Within 48 hours of delivery",
+            "answer": "Standard delivery: 3 to 5 business days.\nRemote delivery: Up to 7 business days.\nDamaged items must be reported within 48 hours.\nReturn requires invoice number and photographs.\nApproved return collection: 3 business days.\nRefund: 7 business days after inspection.",
+            "contexts": [
+                "Standard delivery: 3 to 5 business days.\nRemote delivery: Up to 7 business days.\nDamaged items must be reported within 48 hours.\nReturn requires invoice number and photographs.\nApproved return collection: 3 business days.\nRefund: 7 business days after inspection."
+            ],
+            "sources": [
+                "corpus/greenleaf_company_handbook.txt"
+            ],
+            "source_hit_at_5": 1,
+            "status": "success"
+        },
+        {
+            "id": "Q11",
+            "type": "simple_fact",
+            "question": "How many employees work at GreenLeaf?",
+            "correct_answer": "18 employees",
+            "answer": "[Page 4 - Employees and Sustainability]",
+            "contexts": [
+                "[Page 4 - Employees and Sustainability]",
+                "Total employees: 18.\nOperations: 8 employees.\nSales: 4 employees.\nCustomer support: 3 employees.\nAdministration: 3 employees.\nPackaging: Recyclable cardboard.\nWaste reduction target: 20% by end of 2027.\nBaseline year: 2025."
+            ],
+            "sources": [
+                "corpus/greenleaf_company_handbook.txt"
+            ],
+            "source_hit_at_5": 1,
+            "status": "success"
+        },
+        {
+            "id": "Q12",
+            "type": "simple_fact",
+            "question": "What packaging is used for standard orders?",
+            "correct_answer": "Recyclable cardboard packaging",
+            "answer": "Products include notebooks, printer paper, pens, folders.\nOne notebook pack contains 5 notebooks.\nOne printer paper carton contains 10 reams.\nOne ream contains 500 sheets.\nMinimum free delivery order: Rs.2000.\nOrders below Rs.2000 have Rs.100 delivery fee.\nNormal dispatch: 2 business days.\nCustomized order preparation: 5 business days.",
+            "contexts": [
+                "Products include notebooks, printer paper, pens, folders.\nOne notebook pack contains 5 notebooks.\nOne printer paper carton contains 10 reams.\nOne ream contains 500 sheets.\nMinimum free delivery order: Rs.2000.\nOrders below Rs.2000 have Rs.100 delivery fee.\nNormal dispatch: 2 business days.\nCustomized order preparation: 5 business days.",
+                "Standard delivery: 3 to 5 business days.\nRemote delivery: Up to 7 business days.\nDamaged items must be reported within 48 hours.\nReturn requires invoice number and photographs.\nApproved return collection: 3 business days.\nRefund: 7 business days after inspection.",
+                "Total employees: 18.\nOperations: 8 employees.\nSales: 4 employees.\nCustomer support: 3 employees.\nAdministration: 3 employees.\nPackaging: Recyclable cardboard.\nWaste reduction target: 20% by end of 2027.\nBaseline year: 2025."
+            ],
+            "sources": [
+                "corpus/greenleaf_company_handbook.txt"
+            ],
+            "source_hit_at_5": 1,
+            "status": "success"
+        },
+        {
+            "id": "Q13",
+            "type": "multi_chunk",
+            "question": "For a 1500 INR order, what delivery fee applies and how long does delivery take?",
+            "correct_answer": "100 INR delivery fee; 3 to 5 business days after dispatch",
+            "answer": "Products include notebooks, printer paper, pens, folders.\nOne notebook pack contains 5 notebooks.\nOne printer paper carton contains 10 reams.\nOne ream contains 500 sheets.\nMinimum free delivery order: Rs.2000.\nOrders below Rs.2000 have Rs.100 delivery fee.\nNormal dispatch: 2 business days.\nCustomized order preparation: 5 business days.",
+            "contexts": [
+                "Products include notebooks, printer paper, pens, folders.\nOne notebook pack contains 5 notebooks.\nOne printer paper carton contains 10 reams.\nOne ream contains 500 sheets.\nMinimum free delivery order: Rs.2000.\nOrders below Rs.2000 have Rs.100 delivery fee.\nNormal dispatch: 2 business days.\nCustomized order preparation: 5 business days.",
+                "Standard delivery: 3 to 5 business days.\nRemote delivery: Up to 7 business days.\nDamaged items must be reported within 48 hours.\nReturn requires invoice number and photographs.\nApproved return collection: 3 business days.\nRefund: 7 business days after inspection.",
+                "[Page 3 - Delivery and Returns]",
+                "None: ['month', 'product', 'units_sold', 'revenue_inr']"
+            ],
+            "sources": [
+                "corpus/greenleaf_company_handbook.txt",
+                "corpus/sales_records.csv"
+            ],
+            "source_hit_at_5": 1,
+            "status": "success"
+        },
+        {
+            "id": "Q14",
+            "type": "multi_chunk",
+            "question": "How long does customized order preparation take and when can it be returned?",
+            "correct_answer": "5 business days preparation; return only if damaged or supplied incorrectly",
+            "answer": "Products include notebooks, printer paper, pens, folders.\nOne notebook pack contains 5 notebooks.\nOne printer paper carton contains 10 reams.\nOne ream contains 500 sheets.\nMinimum free delivery order: Rs.2000.\nOrders below Rs.2000 have Rs.100 delivery fee.\nNormal dispatch: 2 business days.\nCustomized order preparation: 5 business days.",
+            "contexts": [
+                "Products include notebooks, printer paper, pens, folders.\nOne notebook pack contains 5 notebooks.\nOne printer paper carton contains 10 reams.\nOne ream contains 500 sheets.\nMinimum free delivery order: Rs.2000.\nOrders below Rs.2000 have Rs.100 delivery fee.\nNormal dispatch: 2 business days.\nCustomized order preparation: 5 business days.",
+                "Standard delivery: 3 to 5 business days.\nRemote delivery: Up to 7 business days.\nDamaged items must be reported within 48 hours.\nReturn requires invoice number and photographs.\nApproved return collection: 3 business days.\nRefund: 7 business days after inspection."
+            ],
+            "sources": [
+                "corpus/greenleaf_company_handbook.txt"
+            ],
+            "source_hit_at_5": 1,
+            "status": "success"
+        },
+        {
+            "id": "Q15",
+            "type": "multi_chunk",
+            "question": "What must a customer provide for a return request and how soon is it collected?",
+            "correct_answer": "Invoice number and clear photographs; collection within 3 business days",
+            "answer": "Standard delivery: 3 to 5 business days.\nRemote delivery: Up to 7 business days.\nDamaged items must be reported within 48 hours.\nReturn requires invoice number and photographs.\nApproved return collection: 3 business days.\nRefund: 7 business days after inspection.",
+            "contexts": [
+                "Standard delivery: 3 to 5 business days.\nRemote delivery: Up to 7 business days.\nDamaged items must be reported within 48 hours.\nReturn requires invoice number and photographs.\nApproved return collection: 3 business days.\nRefund: 7 business days after inspection.",
+                "GreenLeaf Office Supplies was founded in 2021.\nHead office: Coimbatore, Tamil Nadu.\nCore values: Reliability, Simplicity, Responsible Sourcing.\nOperating days: Monday to Saturday.\nCustomer support hours: 9 AM to 6 PM.",
+                "Total employees: 18.\nOperations: 8 employees.\nSales: 4 employees.\nCustomer support: 3 employees.\nAdministration: 3 employees.\nPackaging: Recyclable cardboard.\nWaste reduction target: 20% by end of 2027.\nBaseline year: 2025."
+            ],
+            "sources": [
+                "corpus/greenleaf_company_handbook.txt"
+            ],
+            "source_hit_at_5": 1,
+            "status": "success"
+        },
+        {
+            "id": "Q16",
+            "type": "multi_chunk",
+            "question": "When is a refund processed and what must happen first?",
+            "correct_answer": "Within 7 business days after returned items pass inspection",
+            "answer": "Standard delivery: 3 to 5 business days.\nRemote delivery: Up to 7 business days.\nDamaged items must be reported within 48 hours.\nReturn requires invoice number and photographs.\nApproved return collection: 3 business days.\nRefund: 7 business days after inspection.",
+            "contexts": [
+                "Standard delivery: 3 to 5 business days.\nRemote delivery: Up to 7 business days.\nDamaged items must be reported within 48 hours.\nReturn requires invoice number and photographs.\nApproved return collection: 3 business days.\nRefund: 7 business days after inspection."
+            ],
+            "sources": [
+                "corpus/greenleaf_company_handbook.txt"
+            ],
+            "source_hit_at_5": 1,
+            "status": "success"
+        },
+        {
+            "id": "Q17",
+            "type": "multi_chunk",
+            "question": "Which team handles inventory checks and how many employees are in it?",
+            "correct_answer": "Operations team; 8 employees",
+            "answer": "[Page 4 - Employees and Sustainability]",
+            "contexts": [
+                "[Page 4 - Employees and Sustainability]",
+                "Total employees: 18.\nOperations: 8 employees.\nSales: 4 employees.\nCustomer support: 3 employees.\nAdministration: 3 employees.\nPackaging: Recyclable cardboard.\nWaste reduction target: 20% by end of 2027.\nBaseline year: 2025."
+            ],
+            "sources": [
+                "corpus/greenleaf_company_handbook.txt"
+            ],
+            "source_hit_at_5": 1,
+            "status": "success"
+        },
+        {
+            "id": "Q18",
+            "type": "multi_chunk",
+            "question": "What is the packaging waste reduction goal and baseline year?",
+            "correct_answer": "20% reduction by end of 2027 compared with 2025 baseline",
+            "answer": "Total employees: 18.\nOperations: 8 employees.\nSales: 4 employees.\nCustomer support: 3 employees.\nAdministration: 3 employees.\nPackaging: Recyclable cardboard.\nWaste reduction target: 20% by end of 2027.\nBaseline year: 2025.",
+            "contexts": [
+                "Total employees: 18.\nOperations: 8 employees.\nSales: 4 employees.\nCustomer support: 3 employees.\nAdministration: 3 employees.\nPackaging: Recyclable cardboard.\nWaste reduction target: 20% by end of 2027.\nBaseline year: 2025."
+            ],
+            "sources": [
+                "corpus/greenleaf_company_handbook.txt"
+            ],
+            "source_hit_at_5": 1,
+            "status": "success"
+        },
+        {
+            "id": "Q19",
+            "type": "table_csv",
+            "question": "How many Notebook packs were sold in February 2026?",
+            "correct_answer": "150",
+            "answer": "None: ['2026-01', 'Notebook pack', '120', '18000']",
+            "contexts": [
+                "None: ['2026-01', 'Notebook pack', '120', '18000']",
+                "None: ['2026-02', 'Notebook pack', '150', '22500']",
+                "None: ['2026-03', 'Notebook pack', '100', '15000']",
+                "Products include notebooks, printer paper, pens, folders.\nOne notebook pack contains 5 notebooks.\nOne printer paper carton contains 10 reams.\nOne ream contains 500 sheets.\nMinimum free delivery order: Rs.2000.\nOrders below Rs.2000 have Rs.100 delivery fee.\nNormal dispatch: 2 business days.\nCustomized order preparation: 5 business days.",
+                "None: ['month', 'product', 'units_sold', 'revenue_inr']"
+            ],
+            "sources": [
+                "corpus/sales_records.csv",
+                "corpus/greenleaf_company_handbook.txt"
+            ],
+            "source_hit_at_5": 1,
+            "status": "success"
+        },
+        {
+            "id": "Q20",
+            "type": "table_csv",
+            "question": "What was the revenue from Printer paper cartons in March 2026?",
+            "correct_answer": "36000 INR",
+            "answer": "None: ['2026-01', 'Printer paper carton', '80', '32000']",
+            "contexts": [
+                "None: ['2026-01', 'Printer paper carton', '80', '32000']",
+                "None: ['2026-02', 'Printer paper carton', '75', '30000']",
+                "None: ['2026-03', 'Printer paper carton', '90', '36000']",
+                "Products include notebooks, printer paper, pens, folders.\nOne notebook pack contains 5 notebooks.\nOne printer paper carton contains 10 reams.\nOne ream contains 500 sheets.\nMinimum free delivery order: Rs.2000.\nOrders below Rs.2000 have Rs.100 delivery fee.\nNormal dispatch: 2 business days.\nCustomized order preparation: 5 business days.",
+                "None: ['month', 'product', 'units_sold', 'revenue_inr']"
+            ],
+            "sources": [
+                "corpus/sales_records.csv",
+                "corpus/greenleaf_company_handbook.txt"
+            ],
+            "source_hit_at_5": 1,
+            "status": "success"
+        },
+        {
+            "id": "Q21",
+            "type": "table_csv",
+            "question": "How many Notebook packs were sold in total across three months?",
+            "correct_answer": "370 units",
+            "answer": "Products include notebooks, printer paper, pens, folders.\nOne notebook pack contains 5 notebooks.\nOne printer paper carton contains 10 reams.\nOne ream contains 500 sheets.\nMinimum free delivery order: Rs.2000.\nOrders below Rs.2000 have Rs.100 delivery fee.\nNormal dispatch: 2 business days.\nCustomized order preparation: 5 business days.",
+            "contexts": [
+                "Products include notebooks, printer paper, pens, folders.\nOne notebook pack contains 5 notebooks.\nOne printer paper carton contains 10 reams.\nOne ream contains 500 sheets.\nMinimum free delivery order: Rs.2000.\nOrders below Rs.2000 have Rs.100 delivery fee.\nNormal dispatch: 2 business days.\nCustomized order preparation: 5 business days.",
+                "Total employees: 18.\nOperations: 8 employees.\nSales: 4 employees.\nCustomer support: 3 employees.\nAdministration: 3 employees.\nPackaging: Recyclable cardboard.\nWaste reduction target: 20% by end of 2027.\nBaseline year: 2025.",
+                "None: ['month', 'product', 'units_sold', 'revenue_inr']",
+                "None: ['2026-01', 'Notebook pack', '120', '18000']",
+                "None: ['2026-02', 'Notebook pack', '150', '22500']"
+            ],
+            "sources": [
+                "corpus/greenleaf_company_handbook.txt",
+                "corpus/sales_records.csv"
+            ],
+            "source_hit_at_5": 1,
+            "status": "success"
+        },
+        {
+            "id": "Q22",
+            "type": "table_csv",
+            "question": "What was the total Printer paper carton revenue across three months?",
+            "correct_answer": "98000 INR",
+            "answer": "Products include notebooks, printer paper, pens, folders.\nOne notebook pack contains 5 notebooks.\nOne printer paper carton contains 10 reams.\nOne ream contains 500 sheets.\nMinimum free delivery order: Rs.2000.\nOrders below Rs.2000 have Rs.100 delivery fee.\nNormal dispatch: 2 business days.\nCustomized order preparation: 5 business days.",
+            "contexts": [
+                "Products include notebooks, printer paper, pens, folders.\nOne notebook pack contains 5 notebooks.\nOne printer paper carton contains 10 reams.\nOne ream contains 500 sheets.\nMinimum free delivery order: Rs.2000.\nOrders below Rs.2000 have Rs.100 delivery fee.\nNormal dispatch: 2 business days.\nCustomized order preparation: 5 business days.",
+                "None: ['2026-01', 'Printer paper carton', '80', '32000']",
+                "None: ['2026-02', 'Printer paper carton', '75', '30000']",
+                "None: ['2026-03', 'Printer paper carton', '90', '36000']",
+                "Total employees: 18.\nOperations: 8 employees.\nSales: 4 employees.\nCustomer support: 3 employees.\nAdministration: 3 employees.\nPackaging: Recyclable cardboard.\nWaste reduction target: 20% by end of 2027.\nBaseline year: 2025."
+            ],
+            "sources": [
+                "corpus/greenleaf_company_handbook.txt",
+                "corpus/sales_records.csv"
+            ],
+            "source_hit_at_5": 1,
+            "status": "success"
+        },
+        {
+            "id": "Q23",
+            "type": "unanswerable",
+            "question": "What is the CEO's full name?",
+            "correct_answer": "Unanswerable - not stated in the provided corpus",
+            "answer": "Unanswerable - information is not provided in the corpus.",
+            "contexts": [],
+            "sources": [],
+            "source_hit_at_5": 0,
+            "status": "success"
+        },
+        {
+            "id": "Q24",
+            "type": "unanswerable",
+            "question": "What was the company's exact annual net profit in 2025?",
+            "correct_answer": "Unanswerable - not provided in the corpus",
+            "answer": "Unanswerable - information is not provided in the corpus.",
+            "contexts": [],
+            "sources": [],
+            "source_hit_at_5": 0,
+            "status": "success"
+        },
+        {
+            "id": "Q25",
+            "type": "unanswerable",
+            "question": "What is the personal mobile number of the customer support head?",
+            "correct_answer": "Unanswerable - not provided in the corpus",
+            "answer": "Unanswerable - information is not provided in the corpus.",
+            "contexts": [],
+            "sources": [],
+            "source_hit_at_5": 0,
+            "status": "success"
+        }
+    ]
+}

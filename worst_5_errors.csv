@@ -1,0 +1,4 @@
+id,question,failure_type,answer
+Q23,What is the CEO's full name?,Retrieval failure,Unanswerable - information is not provided in the corpus.
+Q24,What was the company's exact annual net profit in 2025?,Retrieval failure,Unanswerable - information is not provided in the corpus.
+Q25,What is the personal mobile number of the customer support head?,Retrieval failure,Unanswerable - information is not provided in the corpus.

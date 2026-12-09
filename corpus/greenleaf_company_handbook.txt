@@ -1,0 +1,39 @@
+
+[Page 1 - Company Profile]
+
+GreenLeaf Office Supplies was founded in 2021.
+Head office: Coimbatore, Tamil Nadu.
+Core values: Reliability, Simplicity, Responsible Sourcing.
+Operating days: Monday to Saturday.
+Customer support hours: 9 AM to 6 PM.
+
+[Page 2 - Products and Ordering]
+
+Products include notebooks, printer paper, pens, folders.
+One notebook pack contains 5 notebooks.
+One printer paper carton contains 10 reams.
+One ream contains 500 sheets.
+Minimum free delivery order: Rs.2000.
+Orders below Rs.2000 have Rs.100 delivery fee.
+Normal dispatch: 2 business days.
+Customized order preparation: 5 business days.
+
+[Page 3 - Delivery and Returns]
+
+Standard delivery: 3 to 5 business days.
+Remote delivery: Up to 7 business days.
+Damaged items must be reported within 48 hours.
+Return requires invoice number and photographs.
+Approved return collection: 3 business days.
+Refund: 7 business days after inspection.
+
+[Page 4 - Employees and Sustainability]
+
+Total employees: 18.
+Operations: 8 employees.
+Sales: 4 employees.
+Customer support: 3 employees.
+Administration: 3 employees.
+Packaging: Recyclable cardboard.
+Waste reduction target: 20% by end of 2027.
+Baseline year: 2025.
